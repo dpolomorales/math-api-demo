@@ -1,0 +1,2 @@
+# Entorno de producción: más réplicas para mostrar escalado en Helm.
+replicas: 3

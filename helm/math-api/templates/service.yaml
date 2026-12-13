@@ -1,0 +1,17 @@
+# Expone el microservicio fuera del cluster con NodePort (p. ej. Postman en localhost).
+apiVersion: v1
+kind: Service
+metadata:
+  name: math-api
+  labels:
+    app: math-api
+spec:
+  type: {{ .Values.service.type }}
+  selector:
+    app: math-api
+  ports:
+    - port: {{ .Values.port }}
+      targetPort: {{ .Values.port }}
+      {{- if eq .Values.service.type "NodePort" }}
+      nodePort: {{ .Values.service.nodePort }}
+      {{- end }}

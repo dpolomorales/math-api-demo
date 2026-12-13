@@ -1,0 +1,20 @@
+# Valores por defecto. El pipeline actualiza image.tag con el SHA del commit.
+# Si el usuario de Docker Hub no es dpolomorales, cámbialo aquí y en los secrets de Actions.
+image:
+  repository: docker.io/dpolomorales/math-api
+  tag: 5f10a4edaa3eb60744594fecefd8b0e85109b8b1
+
+replicas: 1
+port: 8000
+
+service:
+  type: NodePort
+  nodePort: 30081
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
+  limits:
+    cpu: 200m
+    memory: 128Mi

@@ -1,0 +1,23 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: math-api
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/dpolomorales/math-api-demo.git
+    targetRevision: main
+    path: helm/math-api
+    helm:
+      valueFiles:
+        - values-dev.yaml
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: math-api
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true

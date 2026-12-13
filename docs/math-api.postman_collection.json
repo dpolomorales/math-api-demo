@@ -1,0 +1,95 @@
+{
+  "info": {
+    "name": "Math API",
+    "description": "Pruebas del microservicio de operaciones matemáticas.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/health"
+      }
+    },
+    {
+      "name": "Suma",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"x\": 10,\n  \"y\": 5\n}"
+        },
+        "url": "{{baseUrl}}/suma"
+      }
+    },
+    {
+      "name": "Resta",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"x\": 10,\n  \"y\": 3\n}"
+        },
+        "url": "{{baseUrl}}/resta"
+      }
+    },
+    {
+      "name": "Multiplicacion",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"x\": 4,\n  \"y\": 7\n}"
+        },
+        "url": "{{baseUrl}}/multiplicacion"
+      }
+    },
+    {
+      "name": "Division",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"x\": 20,\n  \"y\": 4\n}"
+        },
+        "url": "{{baseUrl}}/division"
+      }
+    },
+    {
+      "name": "Division entre cero (400)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"x\": 1,\n  \"y\": 0\n}"
+        },
+        "url": "{{baseUrl}}/division"
+      }
+    },
+    {
+      "name": "JSON invalido (400)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"x\": \"no-es-numero\",\n  \"y\": 2\n}"
+        },
+        "url": "{{baseUrl}}/suma"
+      }
+    }
+  ]
+}

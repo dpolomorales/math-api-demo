@@ -1,0 +1,8 @@
+# Prueba local antes de Kubernetes: docker compose up --build
+services:
+  math-api:
+    build: ./service
+    ports:
+      - "8000:8000"
+    environment:
+      PORT: "8000"

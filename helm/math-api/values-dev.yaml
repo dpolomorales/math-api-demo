@@ -1,0 +1,2 @@
+# Entorno de desarrollo: una sola réplica del microservicio.
+replicas: 1
