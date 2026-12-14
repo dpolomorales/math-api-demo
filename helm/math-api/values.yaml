@@ -2,7 +2,7 @@
 # Si el usuario de Docker Hub no es dpolomorales, cámbialo aquí y en los secrets de Actions.
 image:
   repository: docker.io/dpolomorales/math-api
-  tag: 5f10a4edaa3eb60744594fecefd8b0e85109b8b1
+  tag: 81c15e98f8bd8eb029f1cd74622347463c1e7107
 
 replicas: 1
 port: 8000
