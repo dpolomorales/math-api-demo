@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/resta"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "x": 10,
+      "y": 3
+    }
+order: 3000

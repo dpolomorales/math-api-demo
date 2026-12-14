@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/multiplicacion"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "x": 4,
+      "y": 7
+    }
+order: 4000

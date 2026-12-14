@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/division"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "x": 1,
+      "y": 0
+    }
+order: 6000

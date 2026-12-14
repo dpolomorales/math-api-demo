@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{baseUrl}}/suma"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "x": 10,
+      "y": 5
+    }
+order: 2000

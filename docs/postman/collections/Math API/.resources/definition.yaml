@@ -1,0 +1,4 @@
+$kind: collection
+description: Pruebas del microservicio de operaciones matemáticas.
+variables:
+  baseUrl: http://localhost:8000

@@ -1,10 +1,3 @@
 # Entorno de desarrollo: una sola réplica del microservicio.
 # Entorno de desarrollo
-replicas: 2
-resources:
-  requests:
-    cpu: 50m
-    memory: 64Mi
-  limits:
-    cpu: 250m
-    memory: 256Mi
+replicas: 1
